@@ -1,0 +1,19 @@
+Welcome to the test wiki!
+
+Alias
+To invoke Git Bash window
+bash ' "C:\Program Files\Git\bin\sh.exe" --login '
+1. >bash
+2. >start
+3. >start bash
+4. >exit
+alias ll="ls -la"
+alias va="vi ~/alias"
+alias sa="source ~/alias"
+alias vrc="vi ~/_vimrc"
+
+
+GIT
+
+
+
